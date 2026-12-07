@@ -63,7 +63,7 @@ window.CONFIG = {
   pix: {
     ativo: true,
     chave: "aurileneramos995@gmail.com",
-    posicao: {"left":23.34312475039936,"top":50.99654886232034,"width":53.32267434604633,"height":4.977906573192977}
+    posicao: {"left":14.55078624201278,"top":47.08400841182436,"width":71.72523025658946,"height":16.830618524397863}
   },
 
   // ----- TEXTOS DOS BOTÕES -----------------------------------------------
@@ -90,9 +90,9 @@ window.CONFIG = {
   // mostrarTexto: true mostra “Voltar”; false deixa apenas a área clicável.
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
-    presentes: { mostrarTexto:false, posicao: {"left":26.040274311102237,"top":73.12821282445887,"width":47.23002570886582,"height":5.843731969629566} },
-    dresscode: { mostrarTexto:true, posicao: {left:30,top:88,width:40,height:6} },
-    manual: { mostrarTexto:false, posicao: {"left":29.054620107827475,"top":83.54832909678068,"width":41.87858800918531,"height":6.345230096477161} }
+    presentes: { mostrarTexto:false, posicao: {"left":37.28628070087859,"top":82.56434263373191,"width":25.964846870007992,"height":10.331650792873178} },
+    dresscode: { mostrarTexto:false, posicao: {"left":37.15656512080671,"top":88.3452279015996,"width":25.891370681908942,"height":9.682389979347958} },
+    manual: { mostrarTexto:false, posicao: {"left":38.46038338658147,"top":84.12370307977318,"width":23.067092651757193,"height":9.107026970743249} }
   },
 
   // ----- POSIÇÃO DOS BOTÕES NA TELA PRINCIPAL ----------------------------
@@ -101,11 +101,11 @@ window.CONFIG = {
   //   left/top: canto superior esquerdo do botão
   //   width/height: tamanho do botão
     hotspots: {
-        confirm: {left:17,top:60,width:16,height:8.6},
-        map: {left:42,top:60,width:16,height:8.6},
-        gift: {left:67,top:60,width:16,height:8.6},
-        dress: {left:29,top:73.4,width:16,height:8.6},
-        manual: {left:55,top:73.4,width:16,height:8.6}
+        confirm: { left:20.680517422124602, top:64.37284139279204, width:16, height:8.6 },
+        map: { left:42.20446972344249, top:64.25776396234046, width:16, height:8.6 },
+        gift: { left:63.52395230131789, top:64.4879144334885, width:16, height:8.6 },
+        dress: { left:30.22683394069489, top:75.93165079287319, width:16, height:8.6 },
+        manual: { left:54.1821055061901, top:75.70149593197004, width:16, height:8.6 }
   },
 
   // ----- CONTAGEM REGRESSIVA ---------------------------------------------
